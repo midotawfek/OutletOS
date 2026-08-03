@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "outletos"
+version = "0.1.0"
+description = "Python SDK for Smart Power Strips and IoT Power Controllers"
+readme = "README.md"
+requires-python = ">=3.10"
+
+authors = [
+    { name = "Dr Mohamed Tawfek Selim" }
+]
+
+dependencies = [
+    "requests>=2.32.0"
+]
